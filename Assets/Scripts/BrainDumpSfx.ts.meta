@@ -1,0 +1,55 @@
+- !<AssetImportMetadata/267d9e0d-a639-4a5d-937f-bb6d9bb15499>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 506edb64-cf0c-44ae-8f4d-230afcbe5066
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 506edb64-cf0c-44ae-8f4d-230afcbe5066
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> a6558895-0a37-4325-ad79-77d037a6f13e
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/a6558895-0a37-4325-ad79-77d037a6f13e>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: 7e7bd611-293e-442f-b8c5-c22a0a2ace52
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    achieveTrack: false
+    clickTrack: false
+    creatureTrack: false
+    hatchTrack: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - clickTrack: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      creatureTrack: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      hatchTrack: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      achieveTrack: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Asset.AudioTrackAsset clickTrack
+    - // @input Asset.AudioTrackAsset creatureTrack
+    - // @input Asset.AudioTrackAsset hatchTrack
+    - // @input Asset.AudioTrackAsset achieveTrack

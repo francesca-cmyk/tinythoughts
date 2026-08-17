@@ -1,0 +1,52 @@
+- !<AssetImportMetadata/590f6929-48d2-4e2e-9abf-e059c50dc77a>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 5c51cb19-db55-4d65-8b07-d4171c891224
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 5c51cb19-db55-4d65-8b07-d4171c891224
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 201407d1-cddd-4a25-8112-16b10ad59f6e
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/201407d1-cddd-4a25-8112-16b10ad59f6e>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: 104e4933-d42e-48f8-b250-bfde1f8fe33e
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    bestiary: false
+    controller: false
+    fontScale: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - controller: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      bestiary: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      fontScale: 1.250000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType_1 controller
+    - // @input AssignableType_2 bestiary
+    - // @input float fontScale = 1.25
